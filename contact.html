@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support & Grievances — Government College of Engineering, Dharmapuri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+  
+  <header class="site-header">
+    <div class="topbar">
+      <div class="container">
+        <div class="brand">
+          <img src="logo.png" alt="logo"  class="site-logo"/>
+          <div>
+            <h1>Government College of Engineering Dharmapuri</h1>
+            <p class="subtitle">Affiliated • Accredited • Educating Since —</p>
+          </div>
+        </div>
+
+        <button id="mobile-menu-btn" aria-expanded="false" class="mobile-menu-btn">☰</button>
+
+        <nav id="main-nav" class="main-nav">
+          <ul class="menu">
+            <li><a href="index.html">Home</a></li>
+            <li class="has-sub">
+              <a href="about-us.html">About Us ▾</a>
+              <ul class="submenu">
+                <li><a href="genesis.html">Genesis</a></li>
+                <li><a href="our-principal.html">Our Principal</a></li>
+                <li><a href="vision-mission.html">Vision-Mission</a></li>
+              </ul>
+            </li>
+
+            <li class="has-sub">
+              <a href="#">Academics ▾</a>
+              <ul class="submenu">
+                <li><a href="courses-offered.html">Courses Offered</a></li>
+                
+              </ul>
+            </li>
+
+            <li><a href="admission-procedure.html">Admission Procedure</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Flash News -->
+    <div class="flashnews">
+      <div class="container">
+        <strong>Flash news:</strong>
+        <div class="ticker" id="ticker">
+          <div class="ticker-item">First Year - Academic Year 2025-26 - Opening Date (20.08.2025) — Circular</div>
+          <div class="ticker-item">Postponement of Induction Programme scheduled on 11.08.2025</div>
+          <div class="ticker-item">Recruitment of Project Assistant/Fellow</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+    <section class="intro card">
+      <h2>Support & Grievance Redressal</h2>
+      <p class="lead">If you have concerns, complaints or need assistance — whether academic, administrative, hostel-related or related to campus life — please use the form below or contact the respective nodal officers. We aim to resolve issues transparently and within the timelines specified in our policy.</p>
+    </section>
+
+    <section class="grid">
+      <main>
+        <div class="card">
+          <h3 style="margin:0 0 8px 0">Register a Grievance</h3>
+          <form class="grievance" action="#" method="post" onsubmit="return submitGrievance(event)">
+            <div class="row">
+              <div class="col"><input type="text" name="name" placeholder="Your full name" required></div>
+              <div class="col"><input type="email" name="email" placeholder="Email address" required></div>
+            </div>
+
+            <div class="row">
+              <div class="col"><input type="tel" name="phone" placeholder="Phone (optional)"></div>
+              <div class="col"><select name="category" required>
+                <option value="">Select category</option>
+                <option>Academic</option>
+                <option>Administrative</option>
+                <option>Hostel</option>
+                <option>Harassment / Ragging</option>
+                <option>Examination</option>
+                <option>Other</option>
+              </select></div>
+            </div>
+
+            <div>
+              <input type="text" name="subject" placeholder="Subject" required>
+            </div>
+
+            <div>
+              <textarea name="details" placeholder="Describe your grievance with dates, names and any attachments you may have." required></textarea>
+            </div>
+
+            <div class="note">You can also email supporting documents to <strong>grievance@gcedpi.edu.in</strong> or hand-deliver copies to the Admissions Office.</div>
+
+            <div class="actions">
+              <button type="reset" class="btn">Reset</button>
+              <button type="submit" class="btn primary">Submit Grievance</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3 style="margin:0 0 8px 0">Grievance Redressal Policy — Quick Facts</h3>
+          <ul style="margin:0;padding-left:18px;color:var(--muted);line-height:1.6">
+            <li>All grievances acknowledged within <strong>3 working days</strong>.</li>
+            <li>Initial response and action plan within <strong>10 working days</strong>.</li>
+            <li>Escalation path: Department → Grievance Committee → Principal.</li>
+            <li>Anonymous complaints are accepted but may limit investigation details.</li>
+          </ul>
+        </div>
+
+      </main>
+
+      <aside class="aside">
+        <div class="contact-card card">
+          <h4>Office of Grievance</h4>
+          <p style="margin:0;color:var(--muted)"><strong>Grievance Officer:</strong><br/>Prof. S. Ramesh<br/><strong>Email:</strong> grievance@gcedpi.edu.in<br/><strong>Phone:</strong> +91 00000 00000</p>
+        </div>
+
+        <div class="contact-card">
+          <h4>Anti-Ragging & Women’s Cell</h4>
+          <p style="margin:0;color:var(--muted)">If the grievance is related to ragging or sexual harassment, contact the nodal officers immediately. Complaints will be handled confidentially and as per the UGC regulations.</p>
+          <a href="#" style="display:inline-block;margin-top:8px;padding:8px 10px;border-radius:8px;background:#f3f6ff;color:var(--brand);font-weight:700;text-decoration:none">Anti-Ragging Portal</a>
+        </div>
+
+        <div class="contact-card">
+          <h4>Right to Information (RTI)</h4>
+          <p style="margin:0;color:var(--muted)">To file an RTI application, contact the Public Information Officer (PIO) or download the RTI form from our downloads section.</p>
+          <a href="#" style="display:inline-block;margin-top:8px;padding:8px 10px;border-radius:8px;background:#f3f6ff;color:var(--brand);font-weight:700;text-decoration:none">RTI Forms</a>
+        </div>
+
+      </aside>
+    </section>
+
+    <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <!-- Wall of Fame -->
+      <div class="footer-column">
+        <h3>Wall of Fame</h3>
+        <div class="wall-image">
+          <img src="wallframe3.jpeg" alt="Wall of Fame">
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-column">
+        <h3>QUICK LINKS</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          
+        
+          <li><a href="about-us.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="research.html">Research</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer-column">
+        <h3>Contact info</h3>
+        <p>
+          Government College of Engineering Chettikarai<br>
+          Dharmapuri, Tamil Nadu 636 704<br>
+          India
+        </p>
+        <p>Telephone: 8300424565</p>
+        <p>Email: <a href="mailto:principalgcedpi@gmail.com">principalgcedpi@gmail.com</a></p>
+      </div>
+
+      <!-- Testimonials -->
+      <div class="footer-column testimonial-section">
+        <h3>Testimonial Students</h3>
+        <div class="testimonial-slider">
+          <div class="testimonial active">
+            <img src="manoj.jpg" alt="Manoj">
+            <p>"My overall college experience has been amazing. The faculty are very supportive."</p>
+            <strong>- Manoj</strong>
+          </div>
+          <div class="testimonial">
+            <img src="MANJUBHASHINI V.jpg" alt="MANJUBHASHINI">
+            <p>"Our college gave me many opportunities to explore and grow my skills."</p>
+            <strong>- Manjubhashini</strong>
+          </div>
+          <div class="testimonial">
+            <img src="Kishore.png" alt="Kishore">
+            <p>"The infrastructure and resources here are world-class!"</p>
+            <strong>- Kishore</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <p>Copyright © 2024, Government College of Engineering. All Rights Reserved</p>
+      <p>Powered by <a href="#">eNova Solutions</a></p>
+    </div>
+  </footer>
+
+
+  </div>
+
+  <script>
+    function submitGrievance(e){
+      e.preventDefault();
+      // basic client-side validation and confirmation (replace with real submission)
+      alert('Thank you — your grievance has been submitted. Reference ID: GCE'+Math.floor(Math.random()*90000+10000));
+      e.target.reset();
+      return false;
+    }
+  </script>
+  <script src="script.js"></script>
+
+</body>
+</html>
